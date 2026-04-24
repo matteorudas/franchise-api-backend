@@ -185,12 +185,6 @@ Se utilizó **Spring WebFlux** para implementar programación reactiva:
 
 ---
 
-## 🔗 Proyecto relacionado
-
-Este backend hace parte de una solución fullstack.
-
----
-
 ## 👨‍💻 Autor
 
 Julian Mateo Rudas Bernal
